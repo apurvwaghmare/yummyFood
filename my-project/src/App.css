@@ -1,0 +1,24 @@
+.slick-slider .slick-next,
+.slick-slider .slick-prev {
+  width: 30px;
+  height: 30px;
+  background-color: rgb(0, 0, 0);
+  border-radius: 5px;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.slick-slider .slick-next:hover,
+.slick-slider .slick-prev:hover {
+  background-color: black;
+  border: 1px solid black;
+}
+
+
+.slick-slider .slick-next::before,
+.slick-slider .slick-prev::before {
+  color: white;
+  font-size: 18px;
+}
